@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    display: flex;
+    background-color: #1F2937;
+    height: 500px;
+}
+
+.header .logo{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    height: 100px;
+    width: 400px;
+    padding: 10px 100px;
+    color: white;
+}
+
+.header .nav{
+    display: flex;
+    font-size: 18px;
+    color: #E5E7EB;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    width: 400px;
+    padding: 10px;
+    margin-left: 400px;
+}
