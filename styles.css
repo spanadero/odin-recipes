@@ -5,29 +5,97 @@
 }
 
 .header{
-    display: flex;
     background-color: #1F2937;
     height: 500px;
 }
 
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 100px;
+}
+
+
 .header .logo{
     display: flex;
-    justify-content: left;
+    justify-content: flex-start;
     align-items: center;
     height: 100px;
     width: 400px;
-    padding: 10px 100px;
+    padding: 10px 20px;
     color: white;
 }
 
-.header .nav{
-    display: flex;
-    font-size: 18px;
-    color: #E5E7EB;
-    justify-content: space-around;
-    align-items: center;
-    height: 100px;
-    width: 400px;
-    padding: 10px;
-    margin-left: 400px;
+/*Diseño de la barra de navegación*/
+.header .nav {
+  display: flex;
+  font-size: 18px;
+  justify-content: space-around;
+  align-items: center;
+  height: 100px;
+  width: 400px;
+  padding: 10px;
+}
+
+/*Diseño de los enlaces*/
+.header .nav a {
+  color: #E5E7EB; 
+  text-decoration: none; 
+}
+
+/*Hover navegador*/
+.header .nav a:hover {
+  color: #ff9f43;
+  text-decoration: underline; 
+}
+
+.header .hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 300px;
+  padding: 20px 100px;
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+
+.header .hero-main-text {
+  color: #E5E7EB;
+  width: 500px;
+  height: 250px;
+  padding: 20px 22px;
+}
+
+.hero-main-text h2 {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.hero-main-text p {
+  font-size: 18px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.btn-sign {
+  background-color: #496ee7;
+  font-size: 18px;
+    font-weight: 700;
+    padding: 12px 30px;
+    border: none; /*Quita el borde por defecto del navegador*/
+    border-radius: 8px; /*Redondea las esquinas*/
+    cursor: pointer; /* Cambia el cursor a "mano" al pasar por encima*/
+    transition: background-color 0.2s ease; /*Suaviza la transición del color de fondo al pasar el mouse por encima*/
+}
+
+.btn-sign:hover {
+    background-color: #e5892f;
+}
+
+.hero-image img {
+    width: 500px;
+    height: 300px;
+    border-radius: 12px;
+    display: block;
 }
