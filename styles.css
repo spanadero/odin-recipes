@@ -9,6 +9,7 @@
 .header{
     background-color: #1F2937;
     height: 500px;
+    font-family: 'Roboto', sans-serif;
 }
 
 .top-bar{
@@ -106,6 +107,7 @@
 
 .main-content {
     padding: 50px 100px;
+    font-family: 'Roboto', sans-serif;
     background-color: #F3F4F6;
     display: flex;
     flex-direction: column;
@@ -199,18 +201,52 @@
 
 .call-to-cook {
   display: flex;
+  font-family: 'Roboto', sans-serif;
+  justify-content: center;
   align-items: center;
-  height: 400px;
+  height: 250px;
 }
 
 .box-container {
   display: flex;
-  flex-direction: row;
+  background-color: #3882F6;
+  border-radius: 12px;
   justify-content: space-between;
-  width: 100%;
+  width: 900px;
+  height: 125px;
   padding: 0 100px;
 }
 
 .information-ctc{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: white;
+}
 
+.ctc-text p{
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.ctc-text h6{
+  font-size: 16px;
+  font-weight: 100;
+}
+
+.ctc-button{
+  display: flex;
+  margin-left: 175px;
+}
+
+.btn-sign-ctc {
+  background-color: #3882F6;
+  border: 2px solid white;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
 }
