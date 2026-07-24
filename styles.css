@@ -250,3 +250,16 @@
   cursor: pointer;
   transition: background-color 0.2s ease;
 }
+
+/* Footer */
+
+.footer {
+  background-color: #1F2937;
+  font-family: 'Roboto', sans-serif;
+  height: 100px;
+  color: #E5E7EB;
+  padding: 20px 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
