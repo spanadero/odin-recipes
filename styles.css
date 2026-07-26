@@ -47,6 +47,10 @@
   text-decoration: none; 
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 /*Hover browser*/
 .header .nav a:hover {
   color: #ff9f43;
